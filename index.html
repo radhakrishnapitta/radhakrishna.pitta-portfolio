@@ -204,6 +204,70 @@
       font-size: 13px;
       line-height: 1.85;
     }
+    .work {
+      padding: 104px 0 116px;
+      border-top: 1px solid var(--line);
+    }
+    .work-heading { margin-bottom: 44px; }
+    .work-heading h2 {
+      max-width: 620px;
+      margin: 20px 0 0;
+      font-family: var(--serif);
+      font-size: clamp(40px, 5vw, 62px);
+      font-weight: 400;
+      line-height: 1.02;
+      letter-spacing: -.05em;
+    }
+    .work-heading p {
+      max-width: 570px;
+      margin: 18px 0 0;
+      color: #686e69;
+      font-size: 14px;
+      line-height: 1.85;
+    }
+    .work-list { border-top: 1px solid var(--line); }
+    .work-item {
+      display: grid;
+      grid-template-columns: 90px minmax(0, 1fr) minmax(220px, .72fr);
+      gap: 34px;
+      padding: 34px 0 38px;
+      border-bottom: 1px solid var(--line);
+      align-items: start;
+    }
+    .work-index {
+      color: var(--green);
+      font-size: 10px;
+      letter-spacing: .15em;
+      padding-top: 7px;
+    }
+    .work-item h3 {
+      margin: 0 0 12px;
+      font-family: var(--serif);
+      font-size: 29px;
+      font-weight: 400;
+      letter-spacing: -.03em;
+    }
+    .work-item p {
+      margin: 0;
+      color: #686e69;
+      font-size: 13px;
+      line-height: 1.85;
+    }
+    .work-outcome {
+      color: #555d57;
+      font-size: 12px;
+      line-height: 1.8;
+      padding-top: 4px;
+    }
+    .work-outcome strong {
+      display: block;
+      margin-bottom: 7px;
+      color: var(--green);
+      font-size: 9px;
+      font-weight: 650;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
     .scroll-note { color: #858a85; }
     @media (max-width: 800px) {
       .shell { width: min(100% - 40px, 620px); }
@@ -219,6 +283,9 @@
       .focus-heading { align-items: flex-start; flex-direction: column; gap: 18px; margin-bottom: 34px; }
       .focus-grid { grid-template-columns: 1fr; }
       .focus-card { min-height: auto; padding: 26px 24px 30px; }
+      .work { padding: 78px 0 84px; }
+      .work-item { grid-template-columns: 42px 1fr; gap: 14px 20px; padding: 28px 0 30px; }
+      .work-outcome { grid-column: 2; }
       .bottomline { align-items: flex-start; flex-direction: column; gap: 18px; }
       .disciplines { flex-wrap: wrap; gap: 12px 22px; }
     }

@@ -146,6 +146,64 @@
       line-height: 1.95;
     }
     .about-copy p:first-child { color: var(--ink); font-size: 18px; line-height: 1.7; }
+    .focus {
+      padding: 104px 0 116px;
+      border-top: 1px solid var(--line);
+    }
+    .focus-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 40px;
+      margin-bottom: 48px;
+    }
+    .focus-heading h2 {
+      max-width: 520px;
+      margin: 20px 0 0;
+      font-family: var(--serif);
+      font-size: clamp(40px, 5vw, 62px);
+      font-weight: 400;
+      line-height: 1.02;
+      letter-spacing: -.05em;
+    }
+    .focus-heading p {
+      max-width: 360px;
+      margin: 0 0 5px;
+      color: #686e69;
+      font-size: 14px;
+      line-height: 1.8;
+    }
+    .focus-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+    }
+    .focus-card {
+      min-height: 238px;
+      padding: 30px 32px 34px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .focus-number {
+      color: var(--green);
+      font-size: 10px;
+      letter-spacing: .15em;
+    }
+    .focus-card h3 {
+      margin: 29px 0 12px;
+      font-family: var(--serif);
+      font-size: 27px;
+      font-weight: 400;
+      letter-spacing: -.025em;
+    }
+    .focus-card p {
+      max-width: 470px;
+      margin: 0;
+      color: #686e69;
+      font-size: 13px;
+      line-height: 1.85;
+    }
     .scroll-note { color: #858a85; }
     @media (max-width: 800px) {
       .shell { width: min(100% - 40px, 620px); }
@@ -157,6 +215,10 @@
       .visual { min-height: 390px; }
       .about { grid-template-columns: 1fr; gap: 30px; padding: 78px 0 84px; }
       .about h2 { max-width: 520px; }
+      .focus { padding: 78px 0 84px; }
+      .focus-heading { align-items: flex-start; flex-direction: column; gap: 18px; margin-bottom: 34px; }
+      .focus-grid { grid-template-columns: 1fr; }
+      .focus-card { min-height: auto; padding: 26px 24px 30px; }
       .bottomline { align-items: flex-start; flex-direction: column; gap: 18px; }
       .disciplines { flex-wrap: wrap; gap: 12px 22px; }
     }
@@ -235,7 +297,7 @@
         </div>
       </section>
 
-      <div class="bottomline" id="expertise">
+      <div class="bottomline">
         <span class="scroll-note">Connecting the digital model to the built environment</span>
         <div class="disciplines">
           <span>BIM</span><span>Reality capture</span><span>Progress intelligence</span><span>Deviation analysis</span>

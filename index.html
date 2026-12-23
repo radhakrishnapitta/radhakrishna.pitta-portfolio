@@ -13,8 +13,8 @@
     :root{--dark:#17231e;--dark2:#202e27;--paper:#f2f0e9;--white:#fbfaf6;--ink:#202720;--muted:#777e75;--line:#d8d8ce;--lime:#c8e36a;--orange:#e77c51;--serif:Georgia,"Times New Roman",serif;--sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}.wrap{width:min(1280px,calc(100% - 72px));margin:auto}
     .top{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.17);position:absolute;z-index:5;top:0;left:0;width:100%;color:#f7f7ef}.brand{font-size:12px;font-weight:750;letter-spacing:.17em}.brand small{display:block;margin-top:5px;font-size:9px;font-weight:500;letter-spacing:.2em;color:#aeb8ac}.nav{display:flex;gap:29px;align-items:center;font-size:11px;color:#d4dbd2}.nav a{transition:color .2s}.nav a:hover{color:var(--lime)}.nav .contact{border:1px solid #7f8b7e;border-radius:30px;padding:11px 17px;color:#fff}
-    .hero{min-height:780px;background:var(--dark);color:#f7f7ef;position:relative;overflow:hidden;padding:150px 0 72px;display:flex;align-items:center}.hero:before{content:"";position:absolute;width:650px;height:650px;border:1px solid rgba(200,227,106,.2);border-radius:50%;right:-90px;top:100px;box-shadow:0 0 0 70px rgba(200,227,106,.025),0 0 0 140px rgba(200,227,106,.02)}.hero:after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(90deg,transparent,#000 70%);pointer-events:none}
-    .hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}.kicker{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--lime);font-weight:700;display:flex;align-items:center;gap:12px}.kicker:before{content:"";width:26px;height:1px;background:currentColor}h1{font-size:clamp(58px,8.1vw,112px);line-height:.91;letter-spacing:-.075em;font-weight:600;margin:34px 0 28px;max-width:780px}h1 span{font-family:var(--serif);font-weight:400;font-style:italic;color:var(--lime)}.hero-copy>p{max-width:510px;color:#bdc6bc;font-size:15px;line-height:1.9}.hero-actions{display:flex;align-items:center;gap:24px;margin-top:38px}.pill{display:inline-flex;align-items:center;gap:15px;padding:15px 20px;border-radius:30px;background:var(--lime);color:var(--dark);font-size:11px;font-weight:750}.underlink{font-size:11px;color:#d5dbd3}.hero-art{position:relative;min-height:480px;display:grid;place-items:center}.art-note{position:absolute;color:#a9b4a8;font-size:9px;letter-spacing:.18em;text-transform:uppercase}.art-note.one{top:12%;left:7%}.art-note.two{bottom:12%;right:0}.blueprint{width:min(100%,520px);filter:drop-shadow(0 22px 38px rgba(0,0,0,.2));animation:float 9s ease-in-out infinite alternate}@keyframes float{to{transform:translateY(-12px) rotate(1deg)}}.hero-foot{position:absolute;z-index:2;bottom:28px;left:0;width:100%;display:flex;justify-content:space-between;color:#89968b;font-size:9px;letter-spacing:.16em;text-transform:uppercase}
+    .hero{min-height:820px;background:radial-gradient(ellipse at 78% 48%,#31473a 0%,#1d2c23 34%,var(--dark) 72%);color:#f7f7ef;position:relative;overflow:hidden;padding:150px 0 78px;display:flex;align-items:center}.hero:before{content:"";position:absolute;width:780px;height:780px;border:1px solid rgba(200,227,106,.22);border-radius:50%;right:-120px;top:45px;box-shadow:0 0 0 70px rgba(200,227,106,.035),0 0 0 145px rgba(200,227,106,.025),0 0 0 220px rgba(200,227,106,.015)}.hero:after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(90deg,transparent,#000 70%);pointer-events:none}
+    .hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:18px;align-items:center}.kicker{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--lime);font-weight:700;display:flex;align-items:center;gap:12px}.kicker:before{content:"";width:26px;height:1px;background:currentColor}h1{font-size:clamp(64px,8.7vw,122px);line-height:.88;letter-spacing:-.085em;font-weight:650;margin:34px 0 28px;max-width:800px;text-wrap:balance}h1 span{font-family:var(--serif);font-weight:400;font-style:italic;color:var(--lime)}.hero-copy>p{max-width:430px;color:#c5cec3;font-size:14px;line-height:1.8}.hero-actions{display:flex;align-items:center;gap:24px;margin-top:38px}.pill{display:inline-flex;align-items:center;gap:15px;padding:15px 20px;border-radius:30px;background:var(--lime);color:var(--dark);font-size:11px;font-weight:750}.underlink{font-size:11px;color:#d5dbd3}.hero-art{position:relative;min-height:570px;display:grid;place-items:center;margin-right:-35px}.art-note{position:absolute;color:#a9b4a8;font-size:9px;letter-spacing:.18em;text-transform:uppercase}.art-note.one{top:12%;left:7%}.art-note.two{bottom:12%;right:0}.blueprint{width:min(112%,650px);filter:drop-shadow(0 28px 50px rgba(0,0,0,.34));animation:float 9s ease-in-out infinite alternate}@keyframes float{to{transform:translateY(-12px) rotate(1deg)}}.hero-foot{position:absolute;z-index:2;bottom:28px;left:0;width:100%;display:flex;justify-content:space-between;color:#89968b;font-size:9px;letter-spacing:.16em;text-transform:uppercase}
     .ticker{background:var(--lime);padding:15px 0;overflow:hidden;white-space:nowrap;color:#243025;font-size:10px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}.ticker-track{display:flex;justify-content:space-around;gap:30px}
     section{scroll-margin-top:35px}.section{padding:112px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:54px}.label{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#73845c;font-weight:750}.section h2{font-family:var(--serif);font-size:clamp(42px,6vw,76px);font-weight:400;line-height:.98;letter-spacing:-.055em;margin:18px 0 0;max-width:700px}.section-head>p{max-width:390px;margin:0;color:#6e756d;font-size:13px;line-height:1.9}
     .intro{display:grid;grid-template-columns:.75fr 1.25fr;gap:100px;border-bottom:1px solid var(--line)}.intro-stamp{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#7b8578}.intro-copy{max-width:760px}.intro-copy .lead{font-family:var(--serif);font-size:clamp(27px,3.2vw,42px);line-height:1.32;margin:0 0 25px;letter-spacing:-.025em}.intro-copy p:not(.lead){font-size:14px;line-height:1.95;color:#6d756c;max-width:690px}
@@ -43,21 +43,50 @@
         <div class="hero-copy">
           <div class="kicker">Virtual design & construction</div>
           <h1>Making the built world <span>more understood.</span></h1>
-          <p>I work where BIM, construction data and reality capture meet — turning complex site information into clearer progress, better coordination and more informed decisions.</p>
+          <p>Connecting BIM, site reality and construction intelligence to make the built world easier to understand.</p>
           <div class="hero-actions"><a class="pill" href="#work">Explore selected work <span>↗</span></a><a class="underlink" href="#approach">Discover my approach ↓</a></div>
         </div>
         <div class="hero-art" role="img" aria-label="Abstract architectural wireframe with model geometry and point-cloud references">
           <span class="art-note one">Digital twin / field intelligence</span>
-          <svg class="blueprint" viewBox="0 0 560 500" fill="none" aria-hidden="true">
-            <defs><linearGradient id="face" x1="150" y1="90" x2="420" y2="390"><stop stop-color="#d7e0cb"/><stop offset="1" stop-color="#637b69"/></linearGradient></defs>
-            <g stroke="#819582" stroke-width="1" opacity=".55"><path d="M70 360 280 240 490 360 280 480 70 360Z"/><path d="M70 360V150L280 30V240M280 30 490 150V360"/><path d="M105 340 280 240 455 340M105 300 280 200 455 300M105 260 280 160 455 260"/></g>
-            <path d="M155 300 280 228 405 300 280 372 155 300Z" fill="#34483b" stroke="#c8e36a" stroke-width="1.4"/>
-            <path d="M155 300V155L280 83V228L155 300Z" fill="url(#face)" fill-opacity=".92" stroke="#c8e36a" stroke-width="1.4"/>
-            <path d="M280 83 405 155V300L280 228V83Z" fill="#6f8874" fill-opacity=".8" stroke="#c8e36a" stroke-width="1.4"/>
-            <g stroke="#344b3c" stroke-width="1" opacity=".8"><path d="M155 203 280 276 405 203M155 251 280 324 405 251M197 276V179L239 155V252M321 252V155L363 179V276M280 83V228"/></g>
-            <g fill="#c8e36a"><circle cx="105" cy="120" r="3"/><circle cx="125" cy="104" r="2"/><circle cx="445" cy="112" r="3"/><circle cx="465" cy="134" r="2"/><circle cx="95" cy="395" r="2"/><circle cx="130" cy="420" r="3"/><circle cx="438" cy="400" r="2"/><circle cx="468" cy="380" r="3"/><circle cx="280" cy="22" r="3"/><circle cx="300" cy="40" r="2"/><circle cx="255" cy="55" r="2"/></g>
-            <g stroke="#c8e36a" stroke-width="1" opacity=".7"><path d="M280 83V45M155 155 120 135M405 155 440 135M280 372V420"/></g>
-            <g fill="#d7e0cb" font-family="Arial" font-size="9" letter-spacing="1.5"><text x="290" y="39">MODEL</text><text x="72" y="133">SCAN</text><text x="445" y="129">SITE</text></g>
+          <svg class="blueprint" viewBox="0 0 680 560" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="towerA" x1="180" y1="70" x2="360" y2="430"><stop stop-color="#dce5d2"/><stop offset="1" stop-color="#718b76"/></linearGradient>
+              <linearGradient id="towerB" x1="370" y1="150" x2="530" y2="430"><stop stop-color="#8ea58c"/><stop offset="1" stop-color="#405b49"/></linearGradient>
+              <linearGradient id="ground" x1="80" y1="370" x2="580" y2="500"><stop stop-color="#526b58"/><stop offset="1" stop-color="#263c30"/></linearGradient>
+            </defs>
+            <g stroke="#8fa28d" stroke-width="1" opacity=".35">
+              <path d="M45 420 335 250 635 420 340 548 45 420Z"/>
+              <path d="M85 397 335 252 590 397M125 420 335 300 550 420M165 443 335 345 510 443"/>
+              <path d="M335 250V65M45 420V205L335 35 635 205V420"/>
+              <path d="M45 205 335 375 635 205M45 270 335 440 635 270"/>
+            </g>
+            <path d="M95 390 340 248 585 390 340 532 95 390Z" fill="url(#ground)" fill-opacity=".52" stroke="#9aae91" stroke-width="1.2"/>
+            <path d="M175 330V145L305 70V255L175 330Z" fill="url(#towerA)" stroke="#d2e2c5" stroke-width="1.6"/>
+            <path d="M305 70 415 134V320L305 255V70Z" fill="#718b76" stroke="#c8e36a" stroke-width="1.6"/>
+            <path d="M305 255 415 320 415 365 305 301V255Z" fill="#354d3c" stroke="#9eb394"/>
+            <path d="M415 320V180L505 232V372L415 320Z" fill="url(#towerB)" stroke="#c8e36a" stroke-width="1.4"/>
+            <path d="M505 232 555 203V344L505 372V232Z" fill="#425d49" stroke="#9eb394" stroke-width="1.2"/>
+            <path d="M415 180 465 151 555 203 505 232 415 180Z" fill="#9eb99a" stroke="#d2e2c5" stroke-width="1.2"/>
+            <g stroke="#425a46" stroke-width="1.2" opacity=".9">
+              <path d="M175 190 305 115M175 236 305 161M175 282 305 207"/>
+              <path d="M220 304V119M262 280V95M305 116 415 180M305 162 415 226M305 208 415 272"/>
+              <path d="M415 226 505 278M415 272 505 324M445 338V198M475 356V215M505 278 555 250M505 324 555 296"/>
+            </g>
+            <g stroke="#c8e36a" stroke-width="1.2" opacity=".8">
+              <path d="M175 145 145 127M415 134 445 117M555 203 590 183M340 532V555"/>
+              <path d="M145 127H95M445 117H500M590 183H630"/>
+            </g>
+            <g fill="#c8e36a">
+              <circle cx="95" cy="127" r="3"/><circle cx="145" cy="127" r="2.5"/><circle cx="500" cy="117" r="3"/>
+              <circle cx="630" cy="183" r="3"/><circle cx="590" cy="183" r="2"/><circle cx="340" cy="555" r="2.5"/>
+              <circle cx="112" cy="350" r="2"/><circle cx="570" cy="430" r="2.5"/><circle cx="535" cy="455" r="2"/>
+            </g>
+            <g fill="#dce5d2" font-family="Arial" font-size="10" letter-spacing="2">
+              <text x="85" y="112">FIELD DATA</text><text x="500" y="102">BIM MODEL</text><text x="530" y="169">INSIGHT</text>
+            </g>
+            <g stroke="#c8e36a" stroke-width="1" opacity=".45" stroke-dasharray="3 6">
+              <path d="M85 160 175 212M470 95 505 232M95 460 175 330M590 465 505 372"/>
+            </g>
           </svg>
           <span class="art-note two">FIG. 01 — DIGITAL / PHYSICAL</span>
         </div>

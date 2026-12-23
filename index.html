@@ -24,6 +24,11 @@
     .interests{background:#e7e8df}.interest-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:#cbd0c5;border:1px solid #cbd0c5}.interest{background:#e7e8df;padding:28px 30px 32px;min-height:200px}.interest h3{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#71835b;margin:0 0 18px}.tags{display:flex;flex-wrap:wrap;gap:8px}.tags span{border:1px solid #c4cbbd;border-radius:25px;padding:8px 12px;font-size:11px;color:#4f5b4d}.tiny-note{font-size:10px;color:#858d7f;margin-top:20px}
     .perspective{display:grid;grid-template-columns:.8fr 1.2fr;gap:85px}.perspective-copy>p{font-family:var(--serif);font-size:clamp(25px,3vw,38px);line-height:1.4;margin:0 0 35px}.principles{border-top:1px solid var(--line)}.principle{display:grid;grid-template-columns:55px 1fr;gap:20px;padding:21px 0;border-bottom:1px solid var(--line)}.principle .num{color:#788960;padding-top:5px}.principle h3{font-family:var(--serif);font-size:23px;font-weight:400;margin:0 0 7px}.principle p{font-size:12px;line-height:1.8;color:#737b70;margin:0}
     .contact-section{background:var(--dark);color:#f4f3eb;padding:100px 0 35px}.contact-section .label{color:var(--lime)}.contact-main{display:flex;justify-content:space-between;align-items:end;gap:40px;padding-bottom:70px}.contact-main h2{font-family:var(--serif);font-size:clamp(48px,7vw,88px);font-weight:400;letter-spacing:-.06em;line-height:.95;margin:18px 0 0;max-width:700px}.contact-main p{max-width:300px;color:#aeb9ad;font-size:13px;line-height:1.8}.links{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid #445148;border-left:1px solid #445148}.public-link{padding:23px 25px;border-right:1px solid #445148;border-bottom:1px solid #445148;display:flex;justify-content:space-between;align-items:center;transition:background .2s}.public-link:hover{background:#26372d}.public-link strong{font-family:var(--serif);font-size:25px;font-weight:400}.public-link small{display:block;font-size:10px;color:#aeb9ad;margin-top:6px}.public-link em{font-style:normal;color:var(--lime)}.footer{display:flex;justify-content:space-between;padding-top:28px;color:#849185;font-size:9px;letter-spacing:.13em;text-transform:uppercase}
+
+    .visual-story{background:#dfe3d8;padding:100px 0 110px;overflow:hidden}.visual-story .section-head{margin-bottom:42px}.visual-story .section-head h2{max-width:650px}.visual-grid{display:grid;grid-template-columns:1.15fr .85fr .85fr;gap:14px}.visual-card{position:relative;min-height:390px;background:#f3f2eb;overflow:hidden;padding:24px;display:flex;flex-direction:column;justify-content:space-between}.visual-card:first-child{background:#24372c;color:#f5f4ed}.visual-card:nth-child(2){background:#c9d3c3}.visual-card:nth-child(3){background:#e8d9c9}.visual-card .visual-label{font-size:9px;letter-spacing:.2em;text-transform:uppercase;opacity:.72}.visual-card h3{font-family:var(--serif);font-size:30px;font-weight:400;line-height:1.05;max-width:250px;margin:0;position:relative;z-index:2}.visual-card p{font-size:11px;line-height:1.7;max-width:240px;opacity:.72;margin:10px 0 0;position:relative;z-index:2}.visual-card svg{width:100%;height:230px;position:absolute;left:0;top:62px}.visual-card:first-child svg{height:255px;top:70px}.visual-index{position:absolute;right:22px;bottom:22px;font-size:10px;letter-spacing:.15em;opacity:.65}.visual-card .card-copy{position:relative;z-index:2;margin-top:auto}.visual-card:first-child .card-copy{padding-top:245px}.visual-card:not(:first-child) .card-copy{padding-top:230px}.visual-card .visual-label{position:relative;z-index:2}.visual-card svg text{font-family:Arial,sans-serif;letter-spacing:2px}.visual-card:hover svg{transform:translateY(-5px);transition:transform .5s}.visual-card svg{transition:transform .5s}
+    @media(max-width:900px){.visual-grid{grid-template-columns:1fr 1fr}.visual-card:first-child{grid-column:1/-1}.visual-card{min-height:360px}}
+    @media(max-width:560px){.visual-story{padding:76px 0}.visual-grid{grid-template-columns:1fr}.visual-card:first-child{grid-column:auto}.visual-card{min-height:350px}.visual-card:first-child .card-copy{padding-top:230px}.visual-card:not(:first-child) .card-copy{padding-top:220px}}
+
     .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
     @media(max-width:900px){.wrap{width:min(100% - 44px,700px)}.hero{min-height:auto;padding:140px 0 90px}.hero-inner{grid-template-columns:1fr}.hero-art{min-height:390px}.hero:before{right:-320px}.expertise-grid{grid-template-columns:repeat(2,1fr)}.intro,.perspective{grid-template-columns:1fr;gap:30px}.experience-layout{grid-template-columns:1fr;gap:25px}.company-card{max-width:300px}.section-head{align-items:flex-start;flex-direction:column;gap:18px}.contact-main{align-items:flex-start;flex-direction:column}.work-row{grid-template-columns:45px 1fr;gap:15px 20px}.work-result{grid-column:2}.nav{gap:16px}.nav a:not(.contact){display:none}}
     @media(max-width:560px){.wrap{width:calc(100% - 36px)}.top{height:72px}.hero{padding-top:125px}.hero-art{min-height:300px}.hero-foot{font-size:8px}.hero-foot span:last-child{display:none}.section{padding:78px 0}.expertise-grid{grid-template-columns:1fr}.expertise-card{min-height:190px}.expertise-card h3{margin-top:35px}.interest-grid,.links{grid-template-columns:1fr}.interest{min-height:0;padding:24px 20px}.role-points{grid-template-columns:1fr}.footer{gap:16px;flex-direction:column}.hero-actions{gap:17px}.pill{padding:13px 16px}.work-row{grid-template-columns:30px 1fr}.work-result{padding-left:14px}}
@@ -34,7 +39,7 @@
   <header class="top">
     <div class="wrap" style="display:flex;align-items:center;justify-content:space-between">
       <a class="brand" href="#home">RADHAKRISHNA PITTA<small>VDC SPECIALIST · BUILDER</small></a>
-      <nav class="nav" aria-label="Main navigation"><a href="#approach">About</a><a href="#expertise">Expertise</a><a href="#work">Work</a><a href="#interests">Curiosity</a><a class="contact" href="#connect">Let's connect ↗</a></nav>
+      <nav class="nav" aria-label="Main navigation"><a href="#approach">About</a><a href="#expertise">Expertise</a><a href="#visual-work">Visuals</a><a href="#work">Work</a><a href="#interests">Curiosity</a><a class="contact" href="#connect">Let's connect ↗</a></nav>
     </div>
   </header>
   <main id="home">
@@ -94,6 +99,47 @@
       <div class="wrap hero-foot"><span>Connecting information to the built environment</span><span>Scroll to explore ↓</span></div>
     </section>
     <div class="ticker"><div class="wrap ticker-track"><span>BIM</span><span>✳</span><span>Reality capture</span><span>✳</span><span>Progress intelligence</span><span>✳</span><span>Deviation analysis</span><span>✳</span><span>Digital construction</span></div></div>
+
+    <section class="visual-story" id="visual-work">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="label">A visual view of my work</div><h2>Three perspectives. One connected construction story.</h2></div><p>Model information, field evidence and quality insight — brought together to make the physical project easier to understand.</p></div>
+        <div class="visual-grid">
+          <article class="visual-card reveal">
+            <span class="visual-label">01 / Digital model</span>
+            <svg viewBox="0 0 500 270" fill="none" aria-hidden="true">
+              <g stroke="#c8e36a" stroke-width="1.3" opacity=".9"><path d="M65 190 240 88 420 190 245 252 65 190Z"/><path d="M110 164V90L240 16 370 90V164M110 90 240 166 370 90M240 16V166M175 128V53M305 128V53"/><path d="M110 120 240 196 370 120M110 150 240 226 370 150"/></g>
+              <g stroke="#dbe6d4" opacity=".65"><path d="M145 172V102L190 76V146ZM190 146V76L235 102V172ZM260 180V110L305 84V154ZM305 154V84L350 110V180Z"/><path d="M145 102 190 128 235 102M260 110 305 136 350 110"/></g>
+              <g fill="#c8e36a"><circle cx="240" cy="16" r="3"/><circle cx="420" cy="190" r="3"/><circle cx="65" cy="190" r="3"/></g>
+            </svg>
+            <div class="card-copy"><h3>Build the digital picture.</h3><p>BIM components create the structured reference for understanding the project.</p></div><span class="visual-index">MODEL / 01</span>
+          </article>
+          <article class="visual-card reveal">
+            <span class="visual-label">02 / Reality capture</span>
+            <svg viewBox="0 0 380 250" fill="none" aria-hidden="true">
+              <g fill="#526d59" opacity=".18"><circle cx="85" cy="95" r="2"/><circle cx="112" cy="72" r="2"/><circle cx="144" cy="91" r="2"/><circle cx="180" cy="54" r="2"/><circle cx="212" cy="88" r="2"/><circle cx="246" cy="61" r="2"/><circle cx="280" cy="105" r="2"/><circle cx="310" cy="76" r="2"/><circle cx="130" cy="140" r="2"/><circle cx="168" cy="121" r="2"/><circle cx="220" cy="143" r="2"/><circle cx="264" cy="133" r="2"/></g>
+              <g stroke="#3d5a46" stroke-width="1.4"><path d="M62 178 186 104 315 178 190 226 62 178Z"/><path d="M108 151V80L186 34 265 80V151M108 80 186 126 265 80M186 34V126"/><path d="M146 103V58M226 103V58"/></g>
+              <g stroke="#e77c51" stroke-width="2" stroke-dasharray="4 5"><path d="M36 58 108 80M315 58 265 80M190 226V246"/></g>
+              <g fill="#e77c51"><circle cx="36" cy="58" r="4"/><circle cx="315" cy="58" r="4"/><circle cx="190" cy="246" r="4"/></g>
+              <g fill="#526d59" font-size="9"><text x="22" y="43">360°</text><text x="285" y="43">SCAN</text></g>
+            </svg>
+            <div class="card-copy"><h3>Read the real site.</h3><p>Imagery and point clouds provide evidence of what is visible in the field.</p></div><span class="visual-index">CAPTURE / 02</span>
+          </article>
+          <article class="visual-card reveal">
+            <span class="visual-label">03 / Quality insight</span>
+            <svg viewBox="0 0 380 250" fill="none" aria-hidden="true">
+              <g stroke="#76634e" stroke-width="1.2"><path d="M54 190 184 114 322 190 190 238 54 190Z"/><path d="M106 160V91L184 46 262 91V160M106 91 184 136 262 91M184 46V136"/></g>
+              <g stroke="#e77c51" stroke-width="2"><path d="M262 91 295 72V142L262 160"/><path d="M295 72 322 88V160L295 142"/></g>
+              <g fill="#e77c51"><circle cx="295" cy="72" r="4"/><circle cx="322" cy="160" r="4"/></g>
+              <g stroke="#76634e" stroke-dasharray="3 5" opacity=".7"><path d="M295 72 335 42M322 160 350 177M54 190 28 210"/></g>
+              <g fill="#76634e" font-size="9"><text x="270" y="31">CHECK</text><text x="300" y="196">REVIEW</text></g>
+              <path d="M82 205 120 218 154 206" stroke="#e77c51" stroke-width="2"/>
+            </svg>
+            <div class="card-copy"><h3>Turn evidence into insight.</h3><p>Alignment, coverage and deviation checks help teams interpret the information.</p></div><span class="visual-index">INSIGHT / 03</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="section intro wrap reveal" id="approach">
       <div class="intro-stamp">01 / The person behind the process</div>
       <div class="intro-copy"><p class="lead">I’m interested in the space between what a model says, what a site shows, and what a project team needs to know.</p><p>My work is rooted in Virtual Design & Construction: connecting BIM information with site reality through imagery, point clouds and construction data. The goal is not simply to create more information, but to make information useful.</p><p>Outside my day-to-day work, I explore emerging technologies, scientific ideas, automation and the craft of turning questions into practical experiments. I’m a learner who wants to keep building.</p></div>
